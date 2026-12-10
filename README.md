@@ -3,10 +3,6 @@
 A Power BI report that shows a finance head where the accounts payable (AP) liability sits, how old it is, which suppliers and controls drive the risk, and how spend compares with budget. It rebuilds an existing Excel dashboard that covered **Closed POs only** and widens it to every PO status, which surfaced about **25bn of liability** the Excel view never showed.
 
 > All amounts are in INR. Report "as of" date: **31 Dec 2024**. Data: 5,200 PO lines, PO dates 1 Jan 2022 to 31 Dec 2024, 15 suppliers, 14 countries.
-
-<!-- Add screenshots to docs/screenshots/ and uncomment:
-![Overview](docs/screenshots/overview.png)
-![Supplier Details drill-through](docs/screenshots/supplier-details.png)
 -->
 
 ## Headline findings
@@ -95,10 +91,10 @@ Other measures: Total Spend, Outstanding AP, Overdue AP (Due Date before 31 Dec 
 
 ## How to use
 
-1. Open `AP_Dashboard.pbix` (name yours) in [Power BI Desktop](https://powerbi.microsoft.com/desktop/), which is free.
-2. Use the navigation bar and the Year slicer.
-3. Hover over a supplier, country, department, payment terms, risk or tier visual for the tooltip.
-4. Select a supplier, then CTRL+click **Click Here to Analyze** to open Supplier Details. Use the Back button to return.
+1. Open `Accouns_payable.pbix`
+3. Use the navigation bar and the Year slicer.
+4. Hover over a supplier, country, department, payment terms, risk or tier visual for the tooltip.
+5. Select a supplier, then CTRL+click **Click Here to Analyze** to open Supplier Details. Use the Back button to return.
 
 ## Limitations
 
@@ -111,7 +107,7 @@ Other measures: Total Spend, Outstanding AP, Overdue AP (Due Date before 31 Dec 
 ```
 .
 ├── AP_Dashboard.pbix
-├── Dataset_Procurement.xlsx      # add only if you are allowed to share it
+├── Dataset_Procurement.xlsx 
 ├── docs/
 │   └── screenshots/
 └── README.md

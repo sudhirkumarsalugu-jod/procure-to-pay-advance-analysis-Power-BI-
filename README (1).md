@@ -7,8 +7,6 @@ A 10-page Power BI report that gives a finance head a full view of accounts paya
 - **As-of date:** 31 Dec 2024 (one `Report Date` measure drives all aging)
 - **Source:** `Dataset_Procurement.xlsx` (5,200 PO lines, PO dates 2022 to 2024, 15 suppliers, 14 countries, 10 categories, 10 departments)
 
-<!-- Add screenshots here: Overview, Liability & Aging, Controls & Compliance -->
-
 ## Headline findings
 
 All figures are INR, all years, non-cancelled POs unless stated.
@@ -90,4 +88,4 @@ Each page was reconciled to these totals against the source data (Year slicer on
 
 ## Opening the report
 
-Open `AP Dashboard.pbix` in Power BI Desktop. The report is not published to the Power BI service.
+Open `Accounts_payable.pbix` in Power BI Desktop. The report is not published to the Power BI service.
